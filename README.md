@@ -6,7 +6,7 @@ Software Architect II at [Insight](https://www.insight.com/), with a focus on di
 
 Access control services and the pieces they depend on, written in Rust.
 
-- [Sungma](https://github.com/dzong-labs/Sungma) is a relationship-based access control (ReBAC) service modeled on Google's Zanzibar. You give it relationships, such as "Alice is in engineering" and "engineering can view this folder", and it works out whether Alice can open a file inside. When the answer is yes, it shows the chain of relationships behind it. Each decision is recorded with the point in time it was made at, so you can replay it later and see why access was granted, even if the permissions have changed since.
+- [Sungma](https://github.com/dzong-labs/Sungma) is a Zanzibar-style ReBAC service. Checks evaluate userset rewrites over relation tuples at a single revision, and a positive verdict carries its proof: the tuples that establish membership. Revisions double as consistency tokens, which addresses the new enemy problem, and any recorded decision can be replayed against the snapshot that produced it. Writes are ordered Spanner-style, by commit-wait on a clock with bounded uncertainty.
 - [Tsong](https://github.com/dzong-labs/tsong) is an API gateway and RFC 8693 token exchange issuer. It validates tokens from many identity providers and replaces each with one it signs, so services trust a single issuer.
 - [Bounded-clock](https://github.com/dzong-labs/bounded-clock) is a clock whose readings bound the actual time. Sungma uses it to order writes.
 - [Shinje](https://github.com/dzong-labs/Shinje) is a risk-adaptive access control (RAdAC) system, in design. It will use behavior analytics to score each request's risk.
