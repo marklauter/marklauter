@@ -23,19 +23,19 @@ Access control services and the pieces they depend on, written in Rust.
 
 .NET packages, published on [NuGet](https://www.nuget.org/profiles/mlauter), and a bash test runner.
 
-- [Plumber](https://github.com/msl-armory/plumber): middleware pipelines for projects that run without a host, such as console apps, AWS Lambdas and queue consumers.
-- [DynamoDbLite](https://github.com/msl-armory/DynamoDbLite): an in-process DynamoDB client backed by SQLite, for development and tests without AWS.
-- [Lexi](https://github.com/msl-armory/lexi): a zero-allocation lexer.
-- [Pool](https://github.com/msl-armory/pool): a thread-safe object pool for connections, clients and other expensive instances.
-- [Results](https://github.com/msl-armory/result): a `Result<T>` type that models domain failure as a value.
-- [ValueTypes](https://github.com/msl-armory/value-type): contracts for strongly typed wrappers around primitives.
-- [Crucible](https://github.com/msl-armory/crucible): a single-file bash test runner.
+- [Plumber](https://github.com/msl-armory/plumber) is a middleware pipeline library for projects that run without a host, such as console apps, AWS Lambdas and queue consumers.
+- [DynamoDbLite](https://github.com/msl-armory/DynamoDbLite) is an in-process DynamoDB client backed by SQLite, for development and tests without AWS.
+- [Lexi](https://github.com/msl-armory/lexi) is a zero-allocation lexer.
+- [Pool](https://github.com/msl-armory/pool) is a thread-safe object pool for connections, clients and other expensive instances.
+- [Results](https://github.com/msl-armory/result) is a `Result<T>` type that models domain failure as a value.
+- [ValueTypes](https://github.com/msl-armory/value-type) is a set of contracts for strongly typed wrappers around primitives.
+- [Crucible](https://github.com/msl-armory/crucible) is a single-file bash test runner.
 
-### Recent work, December 2026
+### Recent work in the last quarter of 2026
 
-- **Matching DynamoDB's behavior.** DynamoDbLite 3.0 validates items and requests more like the real service does, so tests that pass locally are less likely to fail on AWS. The open issues track the remaining differences.
-- **A faster way to match tokens.** Lexi 5.0 adds `DfaLexer`, which compiles a whole vocabulary into one minimized state machine.
-- **Securing the supply chain.** The packages now publish to NuGet through trusted publishing, with locked dependencies and weekly releases when a shipped dependency updates.
+- DFA lexer with Hopcroft minimization in Lexi 5.0
+- DynamoDB validation parity in DynamoDbLite 3.0
+- NuGet trusted publishing and locked dependencies across all packages
 
 ---
 
