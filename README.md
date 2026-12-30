@@ -1,24 +1,26 @@
 # [Mark Lauter](https://www.linkedin.com/in/marklauter/)
 
-Cloud Solutions Architect at [Insight](https://www.insight.com/). I design and build cloud-based distributed systems for clients. After hours, I write database internals.
+Software Architect II at [Insight](https://www.insight.com/), with a focus on distributed systems engineering and security.
 
 ## I like graphs
 
-A graph is only as good as the storage engine beneath it, and those are hard — so I'm building the pieces in the open, one at a time: a [SQL parser](https://github.com/marklauter/sql-parser) for the Code Crafters SQLite challenge, [data pages](https://github.com/marklauter/pages), a [B-tree](https://github.com/marklauter/btree), a [buffer pool](https://github.com/marklauter/buffer-pool), and a [write-ahead log](https://github.com/marklauter/write-ahead-log).
+A graph is only as good as the storage engine beneath it, and those are hard — so I'm building the pieces in the open, one at a time: a [SQL parser](https://github.com/marklauter/sql-parser) for the Code Crafters SQLite challenge, [data pages](https://github.com/marklauter/pages), a [B-tree](https://github.com/marklauter/btree), a [buffer pool](https://github.com/marklauter/buffer-pool), and a write-ahead log.
 
 I'm still working out how transactions coordinate the buffer pool and the write-ahead log. If you can explain it cleanly, open an issue.
 
-Graphs run through access control, too. [kingo](https://github.com/marklauter/kingo) is my clone-in-progress of Google's Zanzibar — a graph problem and a little-language problem at once: the relation tuples form the graph you traverse, and the userset rewrite rules are a small expression language.
-
 ## I like expression trees
 
-I wrote my first domain-specific language in 1996, for an electric utility billing system. A second followed in 1998, for server-side dynamic HTML rendering. A third in 2008: a query language for a custom GIS database with temporal-spatial sharding. Lately I've been rebuilding the craft from the ground up — a [lexer](https://github.com/marklauter/lexi) and a [recursive-descent interpreter](https://github.com/marklauter/interpreter-redux).
+I wrote my first domain-specific language in 1996, for an electric utility billing system. A second followed in 1998, for server-side dynamic HTML rendering. A third in 2008: a query language for a custom GIS database with temporal-spatial sharding. Lately I've been rebuilding the craft from the ground up — a [lexer](https://github.com/msl-armory/lexi) and a [recursive-descent interpreter](https://github.com/marklauter/interpreter-redux).
 
 I've programmed professionally in FORTRAN, C, C++, Delphi, C#, BASIC, VB.Net, Java, JavaScript, TypeScript, Python, Perl, LISP, and a few obscurities like Object PAL. Pressed for a favorite, I'd name C# and C. I'm slowly catching up on functional programming, because monads make me happy.
 
 ## I like pools and pipelines
 
-[pool](https://github.com/marklauter/pool) is an object pool for dotnet; [plumber](https://github.com/marklauter/plumber) is a request-response middleware pipeline built for AWS Lambda, with a [Serilog extension](https://github.com/marklauter/plumber.serilog.extensions) to match. I also keep [DynamoDbLite](https://github.com/marklauter/DynamoDbLite), a DynamoDB emulator on SQLite, in active development. All three run in real-world projects.
+[MSL Armory](https://github.com/msl-armory) is home to my .NET packages. [Plumber](https://github.com/msl-armory/plumber) is a middleware pipeline for projects that run without a host, such as AWS Lambdas and queue consumers. [Pool](https://github.com/msl-armory/pool) is a thread-safe object pool, and [DynamoDbLite](https://github.com/msl-armory/DynamoDbLite) is an in-process DynamoDB client backed by SQLite. All three run in real-world projects.
+
+## I like access control
+
+[Dzong Labs](https://github.com/dzong-labs) is where I work on access control. [Sungma](https://github.com/dzong-labs/Sungma) is a relationship-based access control service modeled on Google's Zanzibar — a graph problem and a little-language problem at once: the relation tuples form the graph you traverse, and the userset rewrite rules are a small expression language. [Tsong](https://github.com/dzong-labs/tsong) is an API gateway and token exchange issuer, and [Shinje](https://github.com/dzong-labs/Shinje), still early, weighs the risk of each request before allowing it.
 
 ## I like things that fly and things that go beep
 
