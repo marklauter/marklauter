@@ -11,12 +11,13 @@ Access control services and the pieces they depend on, written in Rust.
 - [Tsong](https://github.com/dzong-labs/tsong) is an RFC 8693 token exchange API gateway for centralizing access-token validation: services trust a single issuer, best practices enforced in one place, and impossible to bypass when properly installed.
 - [Bounded-clock](https://github.com/dzong-labs/bounded-clock) is a clock whose readings bound the actual time. Sungma uses it to order writes.
 
-### Recent work, December 2026
+### Recent work in the last quarter of 2026
 
-- **Splitting up Sungma.** Its [Check service](https://github.com/dzong-labs/sungma-check), [Write service](https://github.com/dzong-labs/sungma-write) and [namespace language](https://github.com/dzong-labs/sungma-lang) are moving into their own repositories. The language now compiles rewrite rules to bytecode, which Check's new evaluator reads.
-- **Proving what tests can't cover.** We state each component's guarantees and assumptions, then prove them in [Lean](https://lean-lang.org/). So far that includes the clock's bounds, the rewrite compiler and a reference evaluator that the Rust one is tested against.
-- **Ordering concurrent writes.** Sungma's writes all compete for one head revision, which limits how many writers it can carry. We're working out how to order them by the clock instead.
-- **Trusting the clock.** Bounded-clock had its first release. It asks NTP servers directly, and accounts for drift, leap seconds and suspended machines.
+- Lean proofs of the NTP-based bounded clock
+- Lean proofs of the ACL check service
+- Lean proofs of the Sungma theory description language (TDL)
+- Bytecode compiler and interpreter for TDL
+- Refactor of the multi-version data store
 
 ## [MSL Armory](https://github.com/msl-armory)
 
