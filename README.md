@@ -24,12 +24,12 @@ Access control services and the pieces they depend on, written in Rust.
 .NET packages, published on [NuGet](https://www.nuget.org/profiles/mlauter), and a bash test runner.
 
 - [Plumber](https://github.com/msl-armory/plumber) is a middleware pipeline library for projects that run without a host, such as console apps, AWS Lambdas and queue consumers.
-- [DynamoDbLite](https://github.com/msl-armory/DynamoDbLite) is an in-process DynamoDB client backed by SQLite, for development and tests without AWS.
-- [Lexi](https://github.com/msl-armory/lexi) is a zero-allocation lexer.
 - [Pool](https://github.com/msl-armory/pool) is a thread-safe object pool for connections, clients and other expensive instances.
-- [Results](https://github.com/msl-armory/result) is a `Result<T>` type that models domain failure as a value.
-- [ValueTypes](https://github.com/msl-armory/value-type) is a set of contracts for strongly typed wrappers around primitives.
+- [Lexi](https://github.com/msl-armory/lexi) is a zero-allocation lexer.
+- [DynamoDbLite](https://github.com/msl-armory/DynamoDbLite) is an in-process DynamoDB client backed by SQLite, for development and tests without AWS.
 - [Crucible](https://github.com/msl-armory/crucible) is a single-file bash test runner.
+- [ValueTypes](https://github.com/msl-armory/value-type) is a set of contracts for strongly typed wrappers around primitives.
+- [Results](https://github.com/msl-armory/result) is a `Result<T>` type that models domain failure as a value.
 
 ### Recent work in the last quarter of 2026
 
