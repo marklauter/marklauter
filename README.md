@@ -38,4 +38,4 @@ Access control services and the pieces they depend on, written in Rust.
 
 ---
 
-Fun fact: my first computer was a room I never saw. I reached it through a [Teletype Model 37](https://www.youtube.com/watch?v=MikoF6KZjm0) that printed every screen refresh in full — bang, shake, rumble, pop, beep.
+Fun fact: I first interacted with a computer via a [Teletype Model 37](https://www.youtube.com/watch?v=MikoF6KZjm0). I have no idea where the actual computer was located. We played [Star Trek](https://makinggamesbyyear.itch.io/star-trek-1971). The Model 37 laboriously printed every screen refresh. Bang, shake, rumble, shake, rumble, pop, beep! It shook the whole room. It was the most amazing thing I had ever seen.
